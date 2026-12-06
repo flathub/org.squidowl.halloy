@@ -41,8 +41,8 @@
                 {
                     "type": "archive",
                     "archive-type": "tar-gzip",
-                    "url": "https://github.com/squidowl/halloy/archive/refs/tags/2026.10.tar.gz",
-                    "sha256": "19b77a7e09cf66ef518bfa5b1e8b3c07713373d7468d30500b093e327729a00b"
+                    "url": "https://github.com/squidowl/halloy/archive/refs/tags/2026.10.1.tar.gz",
+                    "sha256": "7d21e1bc545914c69e2cd836caa0e17147edcf154e982847b105507338106920"
                 },
                 "generated-sources.json"
             ]
